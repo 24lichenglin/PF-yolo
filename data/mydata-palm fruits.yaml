@@ -1,0 +1,8 @@
+train: mydata-palm fruits2/images/train  # 128 images
+val: mydata-palm fruits/images/valid  # 128 images
+
+# number of classes
+nc: 1
+
+# class names
+names: [ 'palm fruit']

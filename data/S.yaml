@@ -1,0 +1,9 @@
+train: strawberry3/images/train  # 128 images
+val: strawberry3/images/valid  # 128 images
+test: strawberry3/images/test
+# number of classes
+nc: 4
+
+# class names
+names: [ 'mature', 'young fruit', 'turning', 'flower']
+
